@@ -4,14 +4,14 @@
 
 ### [iartnet.ru](https://iartnet.ru/)
 
-**RU:** интеграции, чат-боты, админки, лендинги  
+**RU:** РёРЅС‚РµРіСЂР°С†РёРё, С‡Р°С‚-Р±РѕС‚С‹, Р°РґРјРёРЅРєРё, Р»РµРЅРґРёРЅРіРё  
 **EN:** integrations, chat bots, admin panels, landing pages
 
 </div>
 
 ---
 
-## О студии / About
+## Рћ СЃС‚СѓРґРёРё / About
 
 <table>
 <tr>
@@ -19,26 +19,26 @@
 <th width="50%">EN</th>
 </tr>
 <tr>
-<td><strong>ArtNet</strong> — студия разработки: автоматизируем процессы, подключаем мессенджеры (в т.ч. MAX-класс), собираем веб-админки и публичные сайты.</td>
+<td><strong>ArtNet</strong> вЂ” СЃС‚СѓРґРёСЏ СЂР°Р·СЂР°Р±РѕС‚РєРё: Р°РІС‚РѕРјР°С‚РёР·РёСЂСѓРµРј РїСЂРѕС†РµСЃСЃС‹, РїРѕРґРєР»СЋС‡Р°РµРј РјРµСЃСЃРµРЅРґР¶РµСЂС‹ (РІ С‚.С‡. MAX-РєР»Р°СЃСЃ), СЃРѕР±РёСЂР°РµРј РІРµР±-Р°РґРјРёРЅРєРё Рё РїСѓР±Р»РёС‡РЅС‹Рµ СЃР°Р№С‚С‹.</td>
 <td><strong>ArtNet</strong> is a boutique dev studio: automation, messenger integrations (incl. MAX-class platforms), admin UIs, and marketing sites.</td>
 </tr>
 </table>
 
 ---
 
-## Фокус / Focus
+## Р¤РѕРєСѓСЃ / Focus
 
 | RU | EN |
 |----|-----|
-| Чат-боты и уведомления | Chat bots and notifications |
-| Backend на **Python** / **FastAPI**, фоновые задачи | **Python** / **FastAPI** backends and workers |
-| SQL, фиды (XML/HTTP), безопасные дефолты | SQL, feeds (XML/HTTP), safe production defaults |
-| Docker и изолированные стенды | Docker and isolated test stands |
-| Лендинги и внутренние панели | Landings and internal dashboards |
+| Р§Р°С‚-Р±РѕС‚С‹ Рё СѓРІРµРґРѕРјР»РµРЅРёСЏ | Chat bots and notifications |
+| Backend РЅР° **Python** / **FastAPI**, С„РѕРЅРѕРІС‹Рµ Р·Р°РґР°С‡Рё | **Python** / **FastAPI** backends and workers |
+| SQL, С„РёРґС‹ (XML/HTTP), Р±РµР·РѕРїР°СЃРЅС‹Рµ РґРµС„РѕР»С‚С‹ | SQL, feeds (XML/HTTP), safe production defaults |
+| Docker Рё РёР·РѕР»РёСЂРѕРІР°РЅРЅС‹Рµ СЃС‚РµРЅРґС‹ | Docker and isolated test stands |
+| Р›РµРЅРґРёРЅРіРё Рё РІРЅСѓС‚СЂРµРЅРЅРёРµ РїР°РЅРµР»Рё | Landings and internal dashboards |
 
 ---
 
-## Стек / Tech
+## РЎС‚РµРє / Tech
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -49,22 +49,22 @@
 
 ---
 
-## На виду / Featured
+## РќР° РІРёРґСѓ / Featured
 
 | Project | RU | EN |
 |---------|----|-----|
-| [**lending_me**](https://github.com/Art-Net-DAG/lending_me) | Личный лендинг для публикации и продвижения | Personal landing page for publish and growth |
+| [**lending_me**](https://github.com/Art-Net-DAG/lending_me) | Р›РёС‡РЅС‹Р№ Р»РµРЅРґРёРЅРі РґР»СЏ РїСѓР±Р»РёРєР°С†РёРё Рё РїСЂРѕРґРІРёР¶РµРЅРёСЏ | Personal landing page for publish and growth |
 
 ---
 
-## Сейчас в работе / Work in progress
+## РЎРµР№С‡Р°СЃ РІ СЂР°Р±РѕС‚Рµ / Work in progress
 
-- **RU:** бот аэропорта в мессенджере **MAX** (расписание, подписки, админка) — репозиторий приватный; демо по запросу.
-- **EN:** airport **MAX** messenger bot (schedules, subscriptions, admin) — private repo; demo on request.
+- **RU:** Р±РѕС‚ Р°СЌСЂРѕРїРѕСЂС‚Р° РІ РјРµСЃСЃРµРЅРґР¶РµСЂРµ **MAX** (СЂР°СЃРїРёСЃР°РЅРёРµ, РїРѕРґРїРёСЃРєРё, Р°РґРјРёРЅРєР°) вЂ” СЂРµРїРѕР·РёС‚РѕСЂРёР№ РїСЂРёРІР°С‚РЅС‹Р№; РґРµРјРѕ РїРѕ Р·Р°РїСЂРѕСЃСѓ.
+- **EN:** airport **MAX** messenger bot (schedules, subscriptions, admin) вЂ” private repo; demo on request.
 
 ---
 
-## Контакты / Contact
+## РљРѕРЅС‚Р°РєС‚С‹ / Contact
 
 <div align="center">
 
