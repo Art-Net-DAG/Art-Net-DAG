@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Art-Net-DAG/Art-Net-DAG/main/assets/banner.svg" width="100%" alt="ArtNet studio" />
+<img src="https://raw.githubusercontent.com/Art-Net-DAG/Art-Net-DAG/main/assets/banner.png" width="920" alt="ArtNet studio" />
 
 ### [iartnet.ru](https://iartnet.ru/)
 
@@ -70,14 +70,5 @@
 
 [![Website](https://img.shields.io/badge/website-iartnet.ru-0d1117?style=for-the-badge&logo=google-chrome&logoColor=white)](https://iartnet.ru/)
 [![GitHub](https://img.shields.io/badge/GitHub-Art--Net--DAG-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Art-Net-DAG)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Art-Net-DAG&show_icons=true&theme=github_dark&hide_border=true&count_private=false" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Art-Net-DAG&layout=compact&theme=github_dark&hide_border=true&count_private=false" alt="Top languages" height="165" />
 
 </div>
