@@ -1,35 +1,44 @@
 <div align="center">
 
-![ArtNet studio](./assets/banner.svg)
+<img src="https://raw.githubusercontent.com/Art-Net-DAG/Art-Net-DAG/main/assets/banner.svg" width="100%" alt="ArtNet studio" />
 
 ### [iartnet.ru](https://iartnet.ru/)
 
-**RU** · интеграции, чат-боты, админки, лендинги  
-**EN** · integrations, chat bots, admin panels, landing pages
+**RU:** интеграции, чат-боты, админки, лендинги  
+**EN:** integrations, chat bots, admin panels, landing pages
 
 </div>
 
 ---
 
-## О студии · About
+## О студии / About
 
-| ???? | ???? |
-|:---:|:---:|
-| **ArtNet** — небольшая студия разработки: автоматизируем процессы, подключаем мессенджеры (в т.ч. MAX-класс), собираем веб-админки и публичные сайты. | **ArtNet** is a boutique dev studio: automation, messenger integrations (incl. MAX-class platforms), admin UIs, and marketing sites. |
-
----
-
-## Фокус · Focus
-
-- ?? Чат-боты и уведомления · Chat bots & notifications  
-- ?? Backend на **Python** / **FastAPI**, очереди и фоновые задачи  
-- ??? Данные: SQL, фиды (XML/HTTP), безопасные дефолты для продакшена  
-- ?? Контейнеры и изолированные стенды · Docker & isolated test stands  
-- ?? Лендинги и внутренние панели · Landings & internal dashboards  
+<table>
+<tr>
+<th width="50%">RU</th>
+<th width="50%">EN</th>
+</tr>
+<tr>
+<td><strong>ArtNet</strong> — студия разработки: автоматизируем процессы, подключаем мессенджеры (в т.ч. MAX-класс), собираем веб-админки и публичные сайты.</td>
+<td><strong>ArtNet</strong> is a boutique dev studio: automation, messenger integrations (incl. MAX-class platforms), admin UIs, and marketing sites.</td>
+</tr>
+</table>
 
 ---
 
-## Стек · Tech
+## Фокус / Focus
+
+| RU | EN |
+|----|-----|
+| Чат-боты и уведомления | Chat bots and notifications |
+| Backend на **Python** / **FastAPI**, фоновые задачи | **Python** / **FastAPI** backends and workers |
+| SQL, фиды (XML/HTTP), безопасные дефолты | SQL, feeds (XML/HTTP), safe production defaults |
+| Docker и изолированные стенды | Docker and isolated test stands |
+| Лендинги и внутренние панели | Landings and internal dashboards |
+
+---
+
+## Стек / Tech
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -40,22 +49,22 @@
 
 ---
 
-## На виду · Featured
+## На виду / Featured
 
-| Project | Description |
-|---------|-------------|
-| [**lending_me**](https://github.com/Art-Net-DAG/lending_me) | ???? Личный лендинг для публикации и продвижения · ???? Personal landing page for publish & growth |
-
----
-
-## Сейчас в работе · Work in progress
-
-???? Бот аэропорта в мессенджере **MAX** (расписание, подписки, админка) — репозиторий приватный; демо по запросу.  
-???? Airport **MAX** messenger bot (schedules, subscriptions, admin) — private repo; demo on request.
+| Project | RU | EN |
+|---------|----|-----|
+| [**lending_me**](https://github.com/Art-Net-DAG/lending_me) | Личный лендинг для публикации и продвижения | Personal landing page for publish and growth |
 
 ---
 
-## Контакты · Contact
+## Сейчас в работе / Work in progress
+
+- **RU:** бот аэропорта в мессенджере **MAX** (расписание, подписки, админка) — репозиторий приватный; демо по запросу.
+- **EN:** airport **MAX** messenger bot (schedules, subscriptions, admin) — private repo; demo on request.
+
+---
+
+## Контакты / Contact
 
 <div align="center">
 
